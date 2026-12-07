@@ -1,0 +1,12 @@
+[project]
+name = "x4good"
+version = "1.0.0"
+description = "X4Good: plataforma de mídia social sobre banco de dados em grafo (Neo4j)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+    # aviso interno do Starlette sobre o TestClient; não afeta o projeto
+    "ignore:Using `httpx` with `starlette.testclient` is deprecated",
+]
